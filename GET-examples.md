@@ -1,20 +1,20 @@
 
 # Example requests & responses - GET
 
-[/diories request](#-diories-request)
+[/diories request](#diories-request)
 
-[/diories response](#-diories-response)
+[/diories response](#diories-response)
 
-[/diories/1 request](#-diories-1-request)
+[/diories/1 request](#diories1-request)
 
-[/diories/1 response](#-diories-1-response)
+[/diories/1 response](#diories1-response)
 
 
 ## /diories request
-[Back to top](#example-requests-responses-get)
+[Back to top](#example-requests--responses---get)
 
 ## /diories response
-[Back to top](#example-requests-responses-get)
+[Back to top](#example-requests--responses---get)
 
 ```
 {
@@ -68,7 +68,7 @@
 ```
 
 ## /diories/1 request
-[Back to top](#example-requests-responses-get)
+[Back to top](#example-requests--responses---get)
 
 ```
 curl 'http://localhost:3000/v1/diories/1'
@@ -77,7 +77,7 @@ curl 'http://localhost:3000/v1/diories/1'
 ```
 
 ## /diories/1 response
-[Back to top](#example-requests-responses-get)
+[Back to top](#example-requests--responses---get)
 
 ```
 
