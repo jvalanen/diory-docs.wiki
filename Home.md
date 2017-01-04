@@ -70,6 +70,12 @@
 ## /diories/1 request
 [Back to top](#example-requests-responses-get)
 
+```
+curl 'http://localhost:3000/v1/diories/3648'
+  -H 'Authorization: 5e423f7c-8545-4ae9-ad7d-634a7f00e03a'
+  -H 'Accept: application/vnd.api+json'
+```
+
 ## /diories/1 response
 [Back to top](#example-requests-responses-get)
 
