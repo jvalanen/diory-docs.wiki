@@ -1,9 +1,20 @@
 
+# Example requests & responses - GET
 
-[/diories](#-diories)
+[/diories request](#-diories-request)
+
+[/diories response](#-diories-response)
+
+[/diories/1 request](#-diories-1-request)
+
+[/diories/1 response](#-diories-1-response)
 
 
-## /diories
+## /diories request
+[Back to top](#example-requests-responses-get)
+
+## /diories response
+[Back to top](#example-requests-responses-get)
 
 ```
 {
@@ -56,8 +67,11 @@
 }
 ```
 
+## /diories/1 request
+[Back to top](#example-requests-responses-get)
 
-## /diories/1
+## /diories/1 response
+[Back to top](#example-requests-responses-get)
 
 ```
 
