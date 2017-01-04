@@ -20,10 +20,10 @@
 {
   "data": [
     {
-      "id": "3648",
+      "id": "1",
       "type": "diories",
       "links": {
-        "self": "http://localhost:3000/v1/diories/3648"
+        "self": "http://localhost:3000/v1/diories/1"
       },
       "attributes": {
         "diory-id": "diomber-diory-diomber-diory-775",
@@ -45,20 +45,20 @@
       "relationships": {
         "connections": {
           "links": {
-            "self": "http://localhost:3000/v1/diories/3648/relationships/connections",
-            "related": "http://localhost:3000/v1/diories/3648/connections"
+            "self": "http://localhost:3000/v1/diories/1/relationships/connections",
+            "related": "http://localhost:3000/v1/diories/1/connections"
           }
         },
         "connected-diories": {
           "links": {
-            "self": "http://localhost:3000/v1/diories/3648/relationships/connected-diories",
-            "related": "http://localhost:3000/v1/diories/3648/connected-diories"
+            "self": "http://localhost:3000/v1/diories/1/relationships/connected-diories",
+            "related": "http://localhost:3000/v1/diories/1/connected-diories"
           }
         },
         "room": {
           "links": {
-            "self": "http://localhost:3000/v1/diories/3648/relationships/room",
-            "related": "http://localhost:3000/v1/diories/3648/room"
+            "self": "http://localhost:3000/v1/diories/1/relationships/room",
+            "related": "http://localhost:3000/v1/diories/1/room"
           }
         }
       }
@@ -71,7 +71,7 @@
 [Back to top](#example-requests-responses-get)
 
 ```
-curl 'http://localhost:3000/v1/diories/3648'
+curl 'http://localhost:3000/v1/diories/1'
   -H 'Authorization: 5e423f7c-8545-4ae9-ad7d-634a7f00e03a'
   -H 'Accept: application/vnd.api+json'
 ```
@@ -82,10 +82,10 @@ curl 'http://localhost:3000/v1/diories/3648'
 ```
 
   "data": {
-    "id": "3648",
+    "id": "1",
     "type": "diories",
     "links": {
-      "self": "http://localhost:3000/v1/diories/3648"
+      "self": "http://localhost:3000/v1/diories/1"
     },
     "attributes": {
       "diory-id": "diomber-diory-diomber-diory-775",
@@ -107,8 +107,8 @@ curl 'http://localhost:3000/v1/diories/3648'
     "relationships": {
       "connections": {
         "links": {
-          "self": "http://localhost:3000/v1/diories/3648/relationships/connections",
-          "related": "http://localhost:3000/v1/diories/3648/connections"
+          "self": "http://localhost:3000/v1/diories/1/relationships/connections",
+          "related": "http://localhost:3000/v1/diories/1/connections"
         },
         "data": [
           {
@@ -123,8 +123,8 @@ curl 'http://localhost:3000/v1/diories/3648'
       },
       "connected-diories": {
         "links": {
-          "self": "http://localhost:3000/v1/diories/3648/relationships/connected-diories",
-          "related": "http://localhost:3000/v1/diories/3648/connected-diories"
+          "self": "http://localhost:3000/v1/diories/1/relationships/connected-diories",
+          "related": "http://localhost:3000/v1/diories/1/connected-diories"
         },
         "data": [
           {
@@ -139,8 +139,8 @@ curl 'http://localhost:3000/v1/diories/3648'
       },
       "room": {
         "links": {
-          "self": "http://localhost:3000/v1/diories/3648/relationships/room",
-          "related": "http://localhost:3000/v1/diories/3648/room"
+          "self": "http://localhost:3000/v1/diories/1/relationships/room",
+          "related": "http://localhost:3000/v1/diories/1/room"
         }
       }
     }
@@ -162,7 +162,7 @@ curl 'http://localhost:3000/v1/diories/3648'
         "room-id": "diomber-rooms-1",
         "created-at": "2016-11-22T12:08:31.190+02:00",
         "updated-at": "2016-11-22T12:08:31.190+02:00",
-        "from-diory-id": 3648,
+        "from-diory-id": 1,
         "to-diory-id": 3649
       },
       "relationships": {
@@ -196,7 +196,7 @@ curl 'http://localhost:3000/v1/diories/3648'
         "room-id": "diomber-rooms-1",
         "created-at": "2016-11-22T12:08:31.201+02:00",
         "updated-at": "2016-11-22T12:08:31.201+02:00",
-        "from-diory-id": 3648,
+        "from-diory-id": 1,
         "to-diory-id": 3650
       },
       "relationships": {
