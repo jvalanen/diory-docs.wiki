@@ -23,6 +23,8 @@ curl 'http://localhost:3000/v1/diories/' \
 [Back to top](#example-requests--responses---get)
 
 ```
+200 - OK
+
 {
   "data": [
     {
@@ -86,7 +88,9 @@ curl 'http://localhost:3000/v1/diories/1'
 [Back to top](#example-requests--responses---get)
 
 ```
+200 - OK
 
+{
   "data": {
     "id": "1",
     "type": "diories",

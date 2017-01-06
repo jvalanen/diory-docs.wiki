@@ -40,6 +40,8 @@ curl 'http://localhost:3000/v1//diories' \
 ## Create new response - POST /diories
 
 ```
+201 - Created
+
 {
    "data" : {
       "id" : "1",
@@ -117,6 +119,8 @@ curl 'http://localhost:3000/v1//diories/1' \
 ## Update response - PATCH /diories/1
 
 ```
+200 - OK
+
 {
    "data" : {
       "id" : "1",
@@ -163,4 +167,15 @@ curl 'http://localhost:3000/v1//diories/1' \
       },
    }
 }
+```
+
+## Delete request - DELETE /diories/1
+
+
+
+## Delete response - DELETE /diories/1
+```
+204 - No content
+
+[no response]
 ```

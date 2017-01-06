@@ -42,6 +42,8 @@ curl 'http://localhost:3000/v1//connections' \
 
 ## Create new response - POST /connections
 ```
+201 - Created
+
 {
    "data" : {
       "id" : "1",
@@ -89,6 +91,9 @@ curl 'http://localhost:3000/v1//connections/1' \
 ```
 
 ## Delete response - DELETE /connections/1
+
 ```
+204 - No content
+
 [no response]
 ```
