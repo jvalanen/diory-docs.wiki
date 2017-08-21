@@ -4,10 +4,6 @@
 
 [Create new response - POST /connections]()
 
-[Update request - PATCH /diories/1/connections/1]()
-
-[Update response PATCH /diories/1/connections/1]()
-
 [Delete request - DELETE /connections/1]()
 
 [Delete response - DELETE /connections/1]()
